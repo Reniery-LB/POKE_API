@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pokédex - Buscador</title>
+</head>
+<body>
+  <main>
+    <h1>Pokédex - Buscador</h1>
+
+    <div id="search-area">
+      <input id="poke_input" type="text" placeholder="Escribe el nombre del Pokémon" />
+      <button id="search_btn">Buscar</button>
+    </div>
+
+    <div id="message" aria-live="polite"></div>
+
+    <section id="result" aria-live="polite">
+      <h2 id="poke_name"></h2>
+      <div id="poke_data"></div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
